@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision
+timm>=0.9
+numpy
+opencv-python
+scikit-image
+scikit-learn
+matplotlib
